@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fretzen — Explore the guitar fretboard</title>
+<meta name="description" content="Play scales on an interactive guitar fretboard. Explore modes, CAGED shapes and chord progressions with Fretzen for Android.">
+<link rel="canonical" href="https://fretzen.app/">
+<link rel="icon" href="assets/pick.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="practice.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="assets/pick.svg" alt="">Fretzen</a>
+<nav><a href="#explore">Fretboard</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+<button class="pill" id="android"><svg viewBox="0 0 24 24" width="21" fill="currentColor" aria-hidden="true"><path d="M1 18a11 11 0 0 1 5.6-8.9L4.5 5.5a.65.65 0 0 1 1.1-.7L7.8 8.5a12 12 0 0 1 8.4 0l2.2-3.7a.65.65 0 0 1 1.1.7l-2.1 3.6A11 11 0 0 1 23 18H1M7 15a1 1 0 1 0 0-2 1 1 0 1 0 0 2M17 15a1 1 0 1 0 0-2 1 1 0 1 0 0 2"/></svg>Android app</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Guitar practice for Android</div>
+<h1>Know your<br>fretboard<span>.</span></h1>
+<p>Explore scales, connect chord shapes, and hear how they fit together. Practice offline with Fretzen.</p>
+<div class="actions"><a class="pill" href="#explore">Try the fretboard <span aria-hidden="true">↓</span></a><a href="#features">Explore features</a></div>
+</div></section>
+<section class="wrap section" id="explore">
+<div class="toolbar"><h2>Interactive fretboard</h2>
+<div class="controls"><select id="key" aria-label="Root note"></select><select id="scale" aria-label="Scale"></select>
+<button id="play" class="pill">Play scale</button></div></div>
+<p>Tap a note to hear it. Orange marks the root.</p>
+<noscript>Enable JavaScript to play the fretboard.</noscript>
+<div class="scroll"><div id="neck"></div></div>
+</section>
+<section class="wrap section" id="features">
+<div class="eyebrow">Inside the Android app</div>
+<h2>Five ways to practice</h2>
+<article><h3>Modes &amp; CAGED</h3><p>Follow a scale across the neck and see where the five familiar chord shapes overlap.</p></article>
+<article><h3>Six-box exercise</h3><p>Practice one section at a time, then fit the whole neck on screen to connect the patterns.</p></article>
+<article><h3>Circle of fifths</h3><p>Move around the circle to find neighboring keys and compare their notes.</p></article>
+<article><h3>Chord playground</h3><p>Build a progression, choose a strum pattern and loop it with a metronome. Transpose it to try another key.</p></article>
+<article><h3>Theory sheet</h3><p>Keep a two-sided reference handy on your phone or print a copy for your music stand.</p></article>
+</section>
+<section class="wrap section" id="faq">
+<h2>Common questions</h2>
+<details><summary>Can I download Fretzen yet?</summary><p>The Android app is in development. You can play the fretboard above in your browser today.</p></details>
+<details><summary>Does it work offline?</summary><p>All five Android lessons are included in the app. This website needs a connection to load.</p></details>
+<details><summary>How do I read the fretboard?</summary><p>The thinnest string is at the top. Start at fret 0 for the open strings in standard tuning. On small screens, swipe sideways to see higher frets.</p></details>
+</section>
+</main>
+<footer class="wrap bar"><a class="brand" href="./"><img src="assets/pick.svg" alt="">Fretzen</a><a href="privacy/">Privacy policy</a></footer>
+<dialog aria-labelledby="title"><form method="dialog"><div class="eyebrow">In development</div><h2 id="title">Fretzen for Android</h2><p>All five lessons run offline on Android 8.0 and up. The app isn’t publicly available yet. In the meantime, try playing a scale here.</p><button class="pill" value="try">Try the fretboard</button><button class="close" aria-label="Close">×</button></form></dialog>
+</body></html>
