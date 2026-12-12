@@ -22,7 +22,7 @@ class Check(HTMLParser):
                 assert path.is_file(), path
 
 assert Path('CNAME').read_text().strip() == 'fretzen.app'
-for page in (Path('index.html'), Path('privacy/index.html')):
+for page in (Path('index.html'), Path('privacy/index.html'), Path('changelog/index.html')):
     ids, links = set(), set()
     Check().feed(page.read_text())
     assert links <= ids, links - ids

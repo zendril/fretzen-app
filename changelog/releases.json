@@ -1,0 +1,24 @@
+{
+  "format": "fretzen.changelog",
+  "version": 1,
+  "unreleased": {
+    "added": [],
+    "changed": [],
+    "fixed": []
+  },
+  "releases": [
+    {
+      "version": "0.1.5",
+      "title": "Build information and update checks",
+      "channel": "internal",
+      "releasedOn": "2026-12-12",
+      "added": [
+        "See the installed version and build number at the top of the Neck tab.",
+        "Check saved practice settings during an Android update and verify Google Play uploads."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "You can now find your installed version and build number at the top of the Neck tab. Include them when sending feedback so we can reproduce issues on the same build."
+    }
+  ]
+}
