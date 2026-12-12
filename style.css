@@ -72,3 +72,11 @@ h1{font-size:clamp(58px,15vw,94px);margin:18px 0}
 article{display:block}article p{margin-top:10px}
 }
 @media(max-width:380px){.actions{gap:10px;flex-wrap:wrap}.actions a{font-size:13px}}
+.footer-links{display:flex;gap:24px}
+.releases{padding-block:clamp(36px,6vw,90px)}
+.releases h1{font-size:clamp(46px,8vw,78px);line-height:1}
+.releases h2{margin-top:18px}
+.releases p{font-size:18px}
+.releases section{border-top:1px solid #16392f33;border-bottom:0;margin-top:36px;padding-block:36px 0}
+.releases>a{display:inline-block;margin-top:28px}
+@media(max-width:540px){.footer-links{flex-direction:column;gap:6px}.footer-links a{font-size:14px}footer.bar{height:100px}}

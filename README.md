@@ -26,3 +26,7 @@ Preview with `python3 -m http.server 3000`. Check the Android dialog, note butto
 5. Future pushes to main publish automatically. Review the privacy text, add a monitored support address and confirm the public Play URL before announcing availability.
 
 DM Sans and DM Serif Display are served locally under the included SIL Open Font Licenses. The illustration and pick mark are website artwork.
+
+## Android release notes
+
+Fretzen's Android release workflow proposes the static files in `changelog/` through a website PR. Review the version, channel, date and Play notes, then run `./cloud/setup.sh` before merging. Correct release information in the app repository and regenerate all three files together.
