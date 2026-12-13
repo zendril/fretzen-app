@@ -4,104 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fretzen — Explore the guitar fretboard</title>
-<meta name="description" content="Play scales on an interactive guitar fretboard. Explore modes, CAGED shapes and chord progressions with Fretzen for Android.">
+<meta name="description" content="Explore Fretzen for Android in five screenshots. Practice scales, chord shapes and progressions offline on your guitar.">
 <link rel="canonical" href="https://fretzen.app/">
 <link rel="icon" href="assets/pick.svg">
 <link rel="stylesheet" href="style.css">
-<script defer src="practice.js"></script>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="./"><img src="assets/pick.svg" alt="">Fretzen</a>
-<nav><a href="#explore">Fretboard</a><a href="#features">Features</a><a href="#sample">Sample</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav>
-<button class="pill" id="android"><svg viewBox="0 0 24 24" width="21" fill="currentColor" aria-hidden="true"><path d="M1 18a11 11 0 0 1 5.6-8.9L4.5 5.5a.65.65 0 0 1 1.1-.7L7.8 8.5a12 12 0 0 1 8.4 0l2.2-3.7a.65.65 0 0 1 1.1.7l-2.1 3.6A11 11 0 0 1 23 18H1M7 15a1 1 0 1 0 0-2 1 1 0 1 0 0 2M17 15a1 1 0 1 0 0-2 1 1 0 1 0 0 2"/></svg>Android app</button>
+<nav><a href="#features">Screenshots</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav>
+<a class="pill" href="#android-help"><svg viewBox="0 0 24 24" width="21" fill="currentColor" aria-hidden="true"><path d="M1 18a11 11 0 0 1 5.6-8.9L4.5 5.5a.65.65 0 0 1 1.1-.7L7.8 8.5a12 12 0 0 1 8.4 0l2.2-3.7a.65.65 0 0 1 1.1.7l-2.1 3.6A11 11 0 0 1 23 18H1M7 15a1 1 0 1 0 0-2 1 1 0 1 0 0 2M17 15a1 1 0 1 0 0-2 1 1 0 1 0 0 2"/></svg>Android app</a>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
 <div class="eyebrow">Guitar practice for Android</div>
 <h1>Know your<br>fretboard<span>.</span></h1>
 <p>Explore scales, connect chord shapes, and hear how they fit together. Practice offline with Fretzen.</p>
-<div class="actions"><a class="pill" href="#explore">Try the fretboard <span aria-hidden="true">↓</span></a><a href="#features">Explore features</a></div>
+<div class="actions"><a class="pill" href="#features">See the app <span aria-hidden="true">↓</span></a><a href="#android-help">Tester guide</a></div>
 </div></section>
-<section class="wrap section" id="explore">
-<div class="toolbar"><h2>Interactive fretboard</h2>
-<div class="controls"><select id="key" aria-label="Root note"></select><select id="scale" aria-label="Scale"></select>
-<button id="play" class="pill">Play scale</button></div></div>
-<p>Tap a note to hear it. Orange marks the root.</p>
-<noscript>Enable JavaScript to play the fretboard.</noscript>
-<div class="scroll"><div id="neck"></div></div>
-</section>
-<section class="wrap section tour" id="features" aria-labelledby="tour-title">
-<div class="tour-layout">
-<div class="tour-copy">
-<div class="tour-title"><div class="eyebrow">Inside the Android app</div>
-<h2 id="tour-title">Five ways to practice</h2></div>
-<div class="lesson-switch" role="group" aria-label="Choose an Android lesson" hidden>
-<button aria-controls="lesson-neck" aria-pressed="true">Neck</button>
-<button aria-controls="lesson-boxes" aria-pressed="false">Boxes</button>
-<button aria-controls="lesson-circle" aria-pressed="false">Circle</button>
-<button aria-controls="lesson-chords" aria-pressed="false">Chords</button>
-<button aria-controls="lesson-theory" aria-pressed="false">Theory</button>
-</div>
-<div aria-live="polite">
-<article id="lesson-neck">
-<h3>Modes &amp; CAGED</h3>
-<p>Choose a starting note and a mode. Follow the same notes through five overlapping chord shapes, then use <strong>Fit whole neck</strong> to see how they connect.</p>
-<a href="#sample">Try the A Dorian project ↓</a>
-</article>
-<article id="lesson-boxes">
-<h3>Six-box exercise</h3>
-<p>Start with G on the low E string. Play the major pentatonic scale in one position, then connect it to the next box.</p>
-<a href="https://zendril.github.io/guitar-diagrams/six-boxes.html?tonic=7&amp;box=e-straddling&amp;palette=pentatonic&amp;labels=notes">Open G major pentatonic ↗</a>
-</article>
-<article id="lesson-circle">
-<h3>Circle of fifths</h3>
-<p>Find G major and its relative minor, E minor. Play a drone and listen to how the same notes sound over each root.</p>
-<a href="https://zendril.github.io/guitar-diagrams/circle-of-fifths.html?key=G">Open the circle in G ↗</a>
-</article>
-<article id="lesson-chords">
-<h3>Chord playground</h3>
-<p>Try a four-bar loop of G, D, Em and C. Slow down the strum or turn on the metronome to practice the changes.</p>
-<a href="https://zendril.github.io/guitar-diagrams/chord-playground.html">Open the chord playground ↗</a>
-</article>
-<article id="lesson-theory">
-<h3>Theory sheet</h3>
-<p>Look up an interval, compare mode formulas or print a two-sided reference for your music stand.</p>
-<a href="https://zendril.github.io/guitar-diagrams/index.html#cheat-sheet">Read the theory sheet ↗</a>
-</article>
-</div>
-<p class="tour-note">You can share a Boxes or Circle lesson from the app. The link opens in a browser with your selections.</p>
+<section class="wrap section" id="features" aria-labelledby="tour-title">
+<div class="eyebrow">Inside the Android app</div>
+<div class="gallery-heading">
+<h2 id="tour-title">Five ways to practice</h2>
+<p>Android 15 screenshots · Larger text</p>
 </div>
 <div class="screens">
-<a href="assets/android/neck.png" data-lesson="lesson-neck"><img src="assets/android/neck.png" width="1080" height="2340" loading="lazy" alt="Neck showing the connected fretboard in Modes and CAGED. View full size."></a>
-<a href="assets/android/boxes.png" data-lesson="lesson-boxes"><img src="assets/android/boxes.png" width="1080" height="2340" loading="lazy" alt="Boxes showing the six positions around the bass strings. View full size."></a>
-<a href="assets/android/circle.png" data-lesson="lesson-circle"><img src="assets/android/circle.png" width="1080" height="2340" loading="lazy" alt="Circle of fifths with key selection and audio controls. View full size."></a>
-<a href="assets/android/chords.png" data-lesson="lesson-chords"><img src="assets/android/chords.png" width="1080" height="2340" loading="lazy" alt="Chord playground with the chord builder and key wheel. View full size."></a>
-<a href="assets/android/theory.png" data-lesson="lesson-theory"><img src="assets/android/theory.png" width="1080" height="2340" loading="lazy" alt="Theory sheet showing the first page of fretboard facts. View full size."></a>
-<small>Android 15 · Preview build · Larger text</small>
-</div>
-</div>
-</section>
-<section class="wrap section" id="sample">
-<div class="sample-panel">
-<div>
-<div class="eyebrow">Free Neck project</div>
-<h2>Find A Dorian<span>.</span></h2>
-<p>Start on the fifth fret of the low E string. Play the notes of G major from A to A. Listen for the F♯ that gives Dorian its sound.</p>
-<div class="sample-actions">
-<a class="pill" download href="assets/a-dorian.json">Download JSON <span aria-hidden="true">↓</span></a>
-<button id="hear-sample" hidden>Hear A Dorian</button>
-</div>
-</div>
-<div>
-<h3>Open it in Fretzen</h3>
-<ol>
-<li>Download the project on your Android device.</li>
-<li>In <strong>Neck → Project data</strong>, choose <strong>Download JSON</strong> to back up your current project. Importing replaces it.</li>
-<li>Choose <strong>Import JSON</strong> and select <strong class="filename">a-dorian.json</strong> in Downloads. Look for A Dorian and G major.</li>
-</ol>
-<p>Prefer a browser? Use <strong>Project data</strong> in the <a href="https://zendril.github.io/guitar-diagrams/">guitar editor ↗</a> to import the same file or make your own.</p>
-</div>
+<figure>
+<a href="assets/android/neck.png"><img src="assets/android/neck.png" width="1080" height="2340" loading="lazy" alt="Full-size Android screenshot of the connected fretboard in E-flat Dorian"></a>
+<figcaption><h3>Modes &amp; CAGED</h3><p>See how five chord shapes overlap across the neck.</p></figcaption>
+</figure>
+<figure>
+<a href="assets/android/boxes.png"><img src="assets/android/boxes.png" width="1080" height="2340" loading="lazy" alt="Full-size Android screenshot of the six-box exercise in A major"></a>
+<figcaption><h3>Six-box method</h3><p>Learn one position at a time, then connect all six.</p></figcaption>
+</figure>
+<figure>
+<a href="assets/android/circle.png"><img src="assets/android/circle.png" width="1080" height="2340" loading="lazy" alt="Full-size Android screenshot of the circle of fifths in C major"></a>
+<figcaption><h3>Circle of fifths</h3><p>Find related keys and hear how a different root changes the sound.</p></figcaption>
+</figure>
+<figure>
+<a href="assets/android/chords.png"><img src="assets/android/chords.png" width="1080" height="2340" loading="lazy" alt="Full-size Android screenshot of the chord builder and key wheel"></a>
+<figcaption><h3>Chord playground</h3><p>Loop a progression and practice the changes at your own tempo.</p></figcaption>
+</figure>
+<figure>
+<a href="assets/android/theory.png"><img src="assets/android/theory.png" width="1080" height="2340" loading="lazy" alt="Full-size Android screenshot of the theory sheet on modes and shapes"></a>
+<figcaption><h3>Theory sheet</h3><p>Look up intervals and modes or print a two-sided reference.</p></figcaption>
+</figure>
 </div>
 </section>
 <section class="wrap section help" id="android-help" aria-labelledby="help-title">
@@ -122,11 +69,12 @@
 </section>
 <section class="wrap section" id="faq">
 <h2>Common questions</h2>
-<details><summary>Can I download Fretzen yet?</summary><p>Android testing is by invitation. See the <a href="#android-help">tester instructions</a> for help joining, installing or updating.</p></details>
-<details><summary>Does it work offline?</summary><p>All five Android lessons are included in the app. This website needs a connection to load.</p></details>
-<details><summary>How do I read the fretboard?</summary><p>The thinnest string is at the top. Start at fret 0 for the open strings in standard tuning. On small screens, swipe sideways to see higher frets.</p></details>
+<div class="answers">
+<div><h3>Can I download Fretzen yet?</h3><p>Testing is by invitation. The <a href="#android-help">tester guide</a> explains how to install Fretzen and keep it up to date.</p></div>
+<div><h3>Can I practice in a browser?</h3><p>The screenshots show the Android app. All five lessons run on your Android device, even when you’re offline.</p></div>
+<div><h3>Where is my practice saved?</h3><p>Fretzen keeps projects and settings on your device. In the Neck tab, use Project data to save a copy of your current project.</p></div>
+</div>
 </section>
 </main>
 <footer class="wrap bar"><a class="brand" href="./"><img src="assets/pick.svg" alt="">Fretzen</a><div class="footer-links"><a href="#support">Support</a><a href="changelog/">Release notes</a><a href="privacy/">Privacy policy</a></div></footer>
-<dialog aria-labelledby="title"><form method="dialog"><div class="eyebrow">Invitation only</div><h2 id="title">Fretzen for Android</h2><p>All five lessons run offline on Android 8.0 and up. If you’ve been invited, use your invitation to join the test. Everyone can try the fretboard here.</p><button class="pill" value="help">Tester instructions</button><button class="try" value="try">Try the fretboard</button><button class="close" aria-label="Close">×</button></form></dialog>
 </body></html>
