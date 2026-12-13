@@ -13,7 +13,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Check local pages and sample
+      - name: Check static pages and screenshots
         run: ./cloud/setup.sh
-      - name: Check published tester guidance and lesson links
+      - name: Check published tester guidance
+        if: github.event_name == 'pull_request'
+        run: python3 cloud/check-live.py --before-deploy
+      - name: Verify the deployed screenshot gallery and removed files
+        if: github.event_name == 'workflow_dispatch'
         run: python3 cloud/check-live.py
