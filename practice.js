@@ -5,6 +5,7 @@ document.querySelector('#android').onclick = () => {
 }
 dialog.onclose = () => {
   if (dialog.returnValue === 'try') location.hash = 'explore'
+  if (dialog.returnValue === 'help') location.hash = 'android-help'
 }
 
 const notes = 'C D♭ D E♭ E F G♭ G A♭ A B♭ B'.split(' ')
@@ -110,3 +111,30 @@ function draw() {
 }
 key.onchange = scale.onchange = draw
 draw()
+
+const lessonSwitch = document.querySelector('.lesson-switch')
+const lessons = lessonSwitch.querySelectorAll('button')
+const screenshots = document.querySelectorAll('.screens a')
+function showLesson(selected) {
+  const id = selected.getAttribute('aria-controls')
+  for (const button of lessons) {
+    button.setAttribute('aria-pressed', String(button === selected))
+    document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected
+  }
+  for (const screen of screenshots) screen.hidden = screen.dataset.lesson !== id
+}
+for (const button of lessons) button.onclick = () => showLesson(button)
+showLesson(lessons[0])
+lessonSwitch.hidden = false
+
+const hearSample = document.querySelector('#hear-sample')
+hearSample.hidden = false
+hearSample.onclick = () => {
+  key.value = '9'
+  scale.value = 'Dorian'
+  draw()
+  location.hash = 'explore'
+  neck.parentElement.scrollLeft = 0
+  play.focus({preventScroll: true})
+  play.click()
+}

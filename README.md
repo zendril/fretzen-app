@@ -8,6 +8,16 @@ In Settings → Codex Cloud → Environments, create **fretzen-app** with `zendr
 
 Preview with `python3 -m http.server 3000`. Check the Android dialog, note buttons, scale controls and privacy link at phone and desktop widths. Use feature branches and pull requests for future updates.
 
+## Android practice guide
+
+- Use the **Android app** button to reach the invitation instructions. Keep invitation links and tester identities out of the repository. Only link to Google Play once the listing is available to the public.
+- The website and privacy page link to `support@fretzen.app`. Check forwarding with a message from an independent account when changing email settings.
+- The five screenshots are from Fretzen 0.1.12 (1012) on the Android 15 Pixel 5 emulator at 1080 × 2340 and 130% font size. Verify each visible lesson against its selected bottom tab before publishing new captures. Use only a disposable test installation.
+- [a-dorian.json](assets/a-dorian.json) came from the [guitar editor](https://zendril.github.io/guitar-diagrams/) at [134e1fe](https://github.com/zendril/guitar-diagrams/commit/134e1fe709691a76f381692f207467963eab110b). To reproduce it, choose A, Dorian, all five CAGED regions and characteristic tones. Open **Project data → Download JSON** and save the file as `a-dorian.json`. Keep the app's Android test fixture in sync. Importing replaces the current Neck project, so back up any work first.
+- Check that the Boxes link opens G major pentatonic with note labels and that the Circle link opens G major. These browser lessons store their selections separately from Android.
+
+Run `./cloud/setup.sh` for offline checks. Run `python3 cloud/check-live.py` with network access to check the published tester instructions, privacy page, release notes and linked guitar lessons. **Website checks** runs both on pull requests. After deployment, run it again from Actions on main and check the sample download.
+
 ## Launch
 
 1. Under [Settings → Pages](https://github.com/zendril/fretzen-app/settings/pages), select **Deploy from a branch**, **main**, **/ (root)** and save. Private repository Pages requires an eligible plan. The published files and history if made public should contain no private app code or secrets.
@@ -23,7 +33,7 @@ Preview with `python3 -m http.server 3000`. Check the Android dialog, note butto
 | CNAME | www | zendril.github.io |
 
 4. Once the DNS check and certificate complete, select **Enforce HTTPS**. Check both https://fretzen.app/ and https://www.fretzen.app/ plus https://fretzen.app/privacy/ in a fresh browser. The .app domain requires working TLS.
-5. Future pushes to main publish automatically. Review the privacy text, add a monitored support address and confirm the public Play URL before announcing availability.
+5. Future pushes to main publish automatically. Review the privacy text, support address and public Play URL before announcing availability.
 
 DM Sans and DM Serif Display are served locally under the included SIL Open Font Licenses. The illustration and pick mark are website artwork.
 
