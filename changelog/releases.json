@@ -8,6 +8,19 @@
   },
   "releases": [
     {
+      "version": "0.1.20",
+      "title": "Guided guitar lessons",
+      "channel": "internal",
+      "releasedOn": "2026-12-18",
+      "added": [
+        "Open Lessons to explore 18 offline guitar lessons, from your first open string to playing across all five pentatonic boxes.",
+        "Follow the animated fretboard in landscape, hear a lick and practice it at your own pace with a backing chord."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Try 18 guided lessons, from a guitar primer to connecting all five pentatonic boxes. Follow the notes on a full-screen fretboard, then slow down or loop a lick and play along with a backing chord. Lessons and tools work offline."
+    },
+    {
       "version": "0.1.5",
       "title": "Build information and update checks",
       "channel": "internal",
