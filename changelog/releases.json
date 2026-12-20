@@ -8,6 +8,23 @@
   },
   "releases": [
     {
+      "version": "0.1.23",
+      "title": "Play along with 25 guided lessons",
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
+      "added": [
+        "Practice three ways out of a pentatonic box. Hear each phrase over Am, then play along as the lead drops out.",
+        "Continue through lesson 25 with major and minor chords, major scale fingerings and intervals."
+      ],
+      "changed": [
+        "Use the numbered steps to revisit a passage. Tap the fretboard to pause or turn on Listen and try for extra practice time."
+      ],
+      "fixed": [
+        "Fixed an Android system prompt that could interrupt automated release checks."
+      ],
+      "playNotes": "Try 25 offline guitar lessons. Tap a step to review it or tap the fretboard to pause. In lessons 3–8, hear a lick over A minor, then play it yourself as the backing continues. Practice three ways out of the pentatonic box. Explore major and minor sounds, the major scale and intervals."
+    },
+    {
       "version": "0.1.20",
       "title": "Guided guitar lessons",
       "channel": "internal",
