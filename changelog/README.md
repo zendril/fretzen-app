@@ -1,5 +1,9 @@
 # Fretzen for Android
 
+## 0.1.33 · Internal testing · 2026-12-22
+
+Turn your phone sideways for Neck. Link boxes, hear slides and diagonals, try three notes per string or swipe along the frets. Tap the pick to switch tools. Lessons 9–18 now let you play over Am, all the way to Box 5. The tools share the lesson colors. Hear Warm clean guitar over sustained Strings or try Soft archtop strums in Chords. Offline playback keeps time through brief screen stalls and resumes paused slides.
+
 ## 0.1.23 · Internal testing · 2026-12-20
 
 Try 25 offline guitar lessons. Tap a step to review it or tap the fretboard to pause. In lessons 3–8, hear a lick over A minor, then play it yourself as the backing continues. Practice three ways out of the pentatonic box. Explore major and minor sounds, the major scale and intervals.

@@ -8,6 +8,22 @@
   },
   "releases": [
     {
+      "version": "0.1.33",
+      "title": "Explore the whole neck and practice across five boxes",
+      "channel": "internal",
+      "releasedOn": "2026-12-22",
+      "added": [
+        "Lessons 9–18 add time to listen and play over A minor. In Lesson 18, find your own way from Box 1 to Box 5 before hearing one possible route.",
+        "Link two boxes in Neck to hear a slide or a diagonal. Choose a box in Full scale to try three notes per string."
+      ],
+      "changed": [
+        "Neck opens in landscape. Tap the pick for navigation or tap the key for settings and Files. Zoom in and swipe along the frets.",
+        "Boxes now live on Neck. Find the separate six-position exercise under Files."
+      ],
+      "fixed": [],
+      "playNotes": "Turn your phone sideways for Neck. Link boxes, hear slides and diagonals, try three notes per string or swipe along the frets. Tap the pick to switch tools. Lessons 9–18 now let you play over Am, all the way to Box 5. The tools share the lesson colors. Hear Warm clean guitar over sustained Strings or try Soft archtop strums in Chords. Offline playback keeps time through brief screen stalls and resumes paused slides."
+    },
+    {
       "version": "0.1.23",
       "title": "Play along with 25 guided lessons",
       "channel": "internal",
