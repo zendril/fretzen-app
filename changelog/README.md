@@ -1,5 +1,11 @@
 # Fretzen for Android
 
+## 0.1.38 · Internal testing · 2026-12-23
+
+Find Neck, Circle, Chords and Intervals together under Tools. Hear intervals in a pentatonic box or on one string. Try the example at the end of Lesson 25. Jump to a topic in Theory or print the reference.
+
+In Chords, play along with a loop, tap its name to save it or build one with Pads or Circle. In Circle, tap the wheel or play the seven chords in a key. Tap the center to stop.
+
 ## 0.1.33 · Internal testing · 2026-12-22
 
 Turn your phone sideways for Neck. Link boxes, hear slides and diagonals, try three notes per string or swipe along the frets. Tap the pick to switch tools. Lessons 9–18 now let you play over Am, all the way to Box 5. The tools share the lesson colors. Hear Warm clean guitar over sustained Strings or try Soft archtop strums in Chords. Offline playback keeps time through brief screen stalls and resumes paused slides.
