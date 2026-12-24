@@ -1,5 +1,9 @@
 # Fretzen for Android
 
+## 0.1.40 · Internal testing · 2026-12-24
+
+Try Ear training in Tools. Compare minor and major thirds in note pairs, chords and licks. In By ear, listen first and play it back after the count. Reveal the fingering, loop an example or shuffle. Open Ear training from the Lesson 25 recap without losing your own practice settings.
+
 ## 0.1.38 · Internal testing · 2026-12-23
 
 Find Neck, Circle, Chords and Intervals together under Tools. Hear intervals in a pentatonic box or on one string. Try the example at the end of Lesson 25. Jump to a topic in Theory or print the reference.

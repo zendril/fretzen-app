@@ -8,6 +8,20 @@
   },
   "releases": [
     {
+      "version": "0.1.40",
+      "title": "Hear a third and play it back",
+      "channel": "internal",
+      "releasedOn": "2026-12-24",
+      "added": [
+        "Open Ear training from Tools. Compare minor and major thirds in note pairs, held chords and licks in all twelve keys.",
+        "In By ear, listen to one example, then play it back in the quiet space. Reveal the fingering, loop the same example hands-free or shuffle.",
+        "Try both versions of a lick from the Lesson 25 recap and return without changing your own practice settings."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Try Ear training in Tools. Compare minor and major thirds in note pairs, chords and licks. In By ear, listen first and play it back after the count. Reveal the fingering, loop an example or shuffle. Open Ear training from the Lesson 25 recap without losing your own practice settings."
+    },
+    {
       "version": "0.1.38",
       "title": "Find and hear intervals on the neck",
       "channel": "internal",
