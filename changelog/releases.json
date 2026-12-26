@@ -8,6 +8,81 @@
   },
   "releases": [
     {
+      "version": "0.1.40",
+      "title": "Hear a third and play it back",
+      "channel": "internal",
+      "releasedOn": "2026-12-24",
+      "added": [
+        "Open Ear training from Tools. Compare minor and major thirds in note pairs, held chords and licks in all twelve keys.",
+        "In By ear, listen to one example, then play it back in the quiet space. Reveal the fingering, loop the same example hands-free or shuffle.",
+        "Try both versions of a lick from the Lesson 25 recap and return without changing your own practice settings."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Try Ear training in Tools. Compare minor and major thirds in note pairs, chords and licks. In By ear, listen first and play it back after the count. Reveal the fingering, loop an example or shuffle. Open Ear training from the Lesson 25 recap without losing your own practice settings."
+    },
+    {
+      "version": "0.1.38",
+      "title": "Find and hear intervals on the neck",
+      "channel": "internal",
+      "releasedOn": "2026-12-23",
+      "added": [
+        "In Intervals, tap notes in a familiar pentatonic box or use Quick find to hear the same interval on one string.",
+        "Open the A to C♯ example from the Lesson 25 recap. Return without changing your own Intervals settings."
+      ],
+      "changed": [
+        "Choose Lessons, Tools or Theory. Tools brings Neck, Circle, Chords and Intervals together. Jump to a topic in the written Theory reference or print the full sheet."
+      ],
+      "fixed": [],
+      "playNotes": "Find Neck, Circle, Chords and Intervals together under Tools. Hear intervals in a pentatonic box or on one string. Try the example at the end of Lesson 25. Jump to a topic in Theory or print the reference.\n\nIn Chords, play along with a loop, tap its name to save it or build one with Pads or Circle. In Circle, tap the wheel or play the seven chords in a key. Tap the center to stop."
+    },
+    {
+      "version": "0.1.33",
+      "title": "Explore the whole neck and practice across five boxes",
+      "channel": "internal",
+      "releasedOn": "2026-12-22",
+      "added": [
+        "Lessons 9–18 add time to listen and play over A minor. In Lesson 18, find your own way from Box 1 to Box 5 before hearing one possible route.",
+        "Link two boxes in Neck to hear a slide or a diagonal. Choose a box in Full scale to try three notes per string."
+      ],
+      "changed": [
+        "Neck opens in landscape. Tap the pick for navigation or tap the key for settings and Files. Zoom in and swipe along the frets.",
+        "Boxes now live on Neck. Find the separate six-position exercise under Files."
+      ],
+      "fixed": [],
+      "playNotes": "Turn your phone sideways for Neck. Link boxes, hear slides and diagonals, try three notes per string or swipe along the frets. Tap the pick to switch tools. Lessons 9–18 now let you play over Am, all the way to Box 5. The tools share the lesson colors. Hear Warm clean guitar over sustained Strings or try Soft archtop strums in Chords. Offline playback keeps time through brief screen stalls and resumes paused slides."
+    },
+    {
+      "version": "0.1.23",
+      "title": "Play along with 25 guided lessons",
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
+      "added": [
+        "Practice three ways out of a pentatonic box. Hear each phrase over Am, then play along as the lead drops out.",
+        "Continue through lesson 25 with major and minor chords, major scale fingerings and intervals."
+      ],
+      "changed": [
+        "Use the numbered steps to revisit a passage. Tap the fretboard to pause or turn on Listen and try for extra practice time."
+      ],
+      "fixed": [
+        "Fixed an Android system prompt that could interrupt automated release checks."
+      ],
+      "playNotes": "Try 25 offline guitar lessons. Tap a step to review it or tap the fretboard to pause. In lessons 3–8, hear a lick over A minor, then play it yourself as the backing continues. Practice three ways out of the pentatonic box. Explore major and minor sounds, the major scale and intervals."
+    },
+    {
+      "version": "0.1.20",
+      "title": "Guided guitar lessons",
+      "channel": "internal",
+      "releasedOn": "2026-12-18",
+      "added": [
+        "Open Lessons to explore 18 offline guitar lessons, from your first open string to playing across all five pentatonic boxes.",
+        "Follow the animated fretboard in landscape, hear a lick and practice it at your own pace with a backing chord."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Try 18 guided lessons, from a guitar primer to connecting all five pentatonic boxes. Follow the notes on a full-screen fretboard, then slow down or loop a lick and play along with a backing chord. Lessons and tools work offline."
+    },
+    {
       "version": "0.1.5",
       "title": "Build information and update checks",
       "channel": "internal",
