@@ -8,6 +8,20 @@
   },
   "releases": [
     {
+      "version": "0.1.76",
+      "title": "See your place in each lesson",
+      "channel": "internal",
+      "releasedOn": "2026-12-28",
+      "added": [
+        "Check off parts as their animations finish. Finish all parts to complete a lesson and see your totals in All lessons."
+      ],
+      "changed": [
+        "Browse each lesson’s outline, resume a saved part or Practice phrase, or open Recap. Guitar basics is Lesson 1, with an option to skip it."
+      ],
+      "fixed": [],
+      "playNotes": "Open Parts for a lesson outline. Gold marks where you left off. Checks show parts you’ve finished. Complete every part to check off a lesson in All lessons. Your earlier saved places carry over. Completion tracking starts with this update.\n\nSee both rings of the Circle of fifths without gaps. In Intervals, both string and fret labels fit above playback on compact phones with larger text."
+    },
+    {
       "version": "0.1.73",
       "title": "Check saved Practice when switching lessons",
       "channel": "internal",

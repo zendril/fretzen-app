@@ -1,5 +1,11 @@
 # Fretzen for Android
 
+## 0.1.76 · Internal testing · 2026-12-28
+
+Open Parts for a lesson outline. Gold marks where you left off. Checks show parts you’ve finished. Complete every part to check off a lesson in All lessons. Your earlier saved places carry over. Completion tracking starts with this update.
+
+See both rings of the Circle of fifths without gaps. In Intervals, both string and fret labels fit above playback on compact phones with larger text.
+
 ## 0.1.73 · Internal testing · 2026-12-28
 
 Resume each lesson after a tool visit. Restart asks first. Try a new string in Lessons 12–16, move slides in 17, compare chords in 19–20 and practice scales and intervals in 21–25. Hear the octave repeat in 16 and follow the 12-fret cycle in 22. Tap a string in Neck, stay in key in Circle and loop changes in Chords. Echo licks in Ear training and count frets in Intervals. Neck, recaps and Intervals fit larger text better. Switch via Tools and look for the floral pick.
