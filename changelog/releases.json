@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.1.73",
+      "title": "Check saved Practice when switching lessons",
+      "channel": "internal",
+      "releasedOn": "2026-12-28",
+      "added": [],
+      "changed": [
+        "Android checks now cover reopening a saved phrase in Practice, visiting another lesson and returning to the original recap."
+      ],
+      "fixed": [],
+      "playNotes": "Resume each lesson after a tool visit. Restart asks first. Try a new string in Lessons 12–16, move slides in 17, compare chords in 19–20 and practice scales and intervals in 21–25. Hear the octave repeat in 16 and follow the 12-fret cycle in 22. Tap a string in Neck, stay in key in Circle and loop changes in Chords. Echo licks in Ear training and count frets in Intervals. Neck, recaps and Intervals fit larger text better. Switch via Tools and look for the floral pick."
+    },
+    {
       "version": "0.1.40",
       "title": "Hear a third and play it back",
       "channel": "internal",

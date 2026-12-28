@@ -1,5 +1,9 @@
 # Fretzen for Android
 
+## 0.1.73 · Internal testing · 2026-12-28
+
+Resume each lesson after a tool visit. Restart asks first. Try a new string in Lessons 12–16, move slides in 17, compare chords in 19–20 and practice scales and intervals in 21–25. Hear the octave repeat in 16 and follow the 12-fret cycle in 22. Tap a string in Neck, stay in key in Circle and loop changes in Chords. Echo licks in Ear training and count frets in Intervals. Neck, recaps and Intervals fit larger text better. Switch via Tools and look for the floral pick.
+
 ## 0.1.40 · Internal testing · 2026-12-24
 
 Try Ear training in Tools. Compare minor and major thirds in note pairs, chords and licks. In By ear, listen first and play it back after the count. Reveal the fingering, loop an example or shuffle. Open Ear training from the Lesson 25 recap without losing your own practice settings.
