@@ -8,6 +8,24 @@
   },
   "releases": [
     {
+      "version": "0.1.78",
+      "title": "From the first string to the first box",
+      "channel": "internal",
+      "releasedOn": "2026-12-29",
+      "added": [
+        "See the fretting hand, compare TAB with string and fret labels, and follow a single pick through a slide.",
+        "Hear matching pitches and octaves, then find the A in every Quad and Hex."
+      ],
+      "changed": [
+        "Build Box 1 from familiar shapes, hear its five note names repeat and follow each escape out and back.",
+        "Follow the lick on a fretboard at the end of every lesson. Replay the lesson or move on while practicing."
+      ],
+      "fixed": [
+        "Keep saved places aligned with the expanded lessons and give longer explanations room on short screens."
+      ],
+      "playNotes": "Start with the two E strings, finger numbers, TAB and a one-pick slide. Compare notes at the same pitch and in different octaves. Find A in the Quad and Hex, build Box 1 and follow three ways out and back. Every lesson now ends with a fretboard you can hear and practice on, with Replay lesson and Next lesson always close by."
+    },
+    {
       "version": "0.1.76",
       "title": "See your place in each lesson",
       "channel": "internal",

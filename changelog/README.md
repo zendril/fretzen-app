@@ -1,5 +1,9 @@
 # Fretzen for Android
 
+## 0.1.78 · Internal testing · 2026-12-29
+
+Start with the two E strings, finger numbers, TAB and a one-pick slide. Compare notes at the same pitch and in different octaves. Find A in the Quad and Hex, build Box 1 and follow three ways out and back. Every lesson now ends with a fretboard you can hear and practice on, with Replay lesson and Next lesson always close by.
+
 ## 0.1.76 · Internal testing · 2026-12-28
 
 Open Parts for a lesson outline. Gold marks where you left off. Checks show parts you’ve finished. Complete every part to check off a lesson in All lessons. Your earlier saved places carry over. Completion tracking starts with this update.
